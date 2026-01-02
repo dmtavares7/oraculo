@@ -1,0 +1,64 @@
+# Orquestrador de Logística e Transporte
+# Dependências principais
+
+# APIs e HTTP
+requests==2.31.0
+httpx==0.25.2
+googlemaps==4.10.0
+beautifulsoup4==4.12.2  # Para scraping da calculadora ANTT
+
+# Processamento de dados
+pandas>=2.2.0  # Compatível com Python 3.13
+numpy>=1.26.0  # Compatível com Python 3.13
+scipy>=1.11.0  # Para cálculos estatísticos e científicos
+openpyxl>=3.1.2  # Para Excel
+xlrd>=2.0.1  # Para Excel antigo
+
+# Análise e visualização
+matplotlib>=3.9.0  # Compatível com Python 3.13
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Configuração e ambiente
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Utilitários
+python-dateutil>=2.8.2
+pytz>=2024.1
+tqdm>=4.66.1
+
+# CLI
+rich==13.7.0
+typer==0.9.0
+
+# API REST
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Cache e performance
+cachetools==5.3.2
+
+# Logging
+loguru==0.7.2
+
+# IA Providers (opcional - instale apenas o que usar)
+# OpenAI (GPT-5.2, GPT-4o)
+openai==1.12.0
+
+# Anthropic (Claude Opus 4.5, Sonnet 4.5)
+anthropic==0.18.1
+
+# Google Gemini 3.0
+google-generativeai==0.3.2
+
+# Ollama (já vem com requests, mas pode precisar de ajustes)
+
+# CrewAI (Multi-Agente) - Opcional
+crewai==0.28.8
+langchain==0.1.0  # Dependência do CrewAI
+langchain-openai==0.0.5  # Para usar OpenAI com CrewAI
+langchain-anthropic==0.1.0  # Para usar Anthropic com CrewAI
+langchain-google-genai==0.0.6  # Para usar Gemini com CrewAI

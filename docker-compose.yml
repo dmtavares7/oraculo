@@ -1,0 +1,9 @@
+services:
+  sillytavern:
+    image: sillytavern/sillytavern:release
+    container_name: sillytavern
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./sillytavern-data:/home/node/app/data
+    restart: unless-stopped
